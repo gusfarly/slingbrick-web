@@ -1,0 +1,23 @@
+{
+  "id": 143,
+  "kind": "clear",
+  "difficulty": "medium",
+  "field": "rect",
+  "grid": [
+    "S.S.S.S",
+    "TTTTTTT",
+    "TTNNTNT",
+    "TN.E.NT",
+    "TNNTTNT"
+  ],
+  "introduceBrick": "",
+  "introduceDrop": "",
+  "introduceItem": "",
+  "drops": ["WideZone", "Piercing", "Sticky"],
+  "dropChance": 0.12,
+  "timeLimit": 115,
+  "holdTime": 1.2,
+  "starTimes": [100, 107],
+  "maxLaunches": 53,
+  "coins": 24
+}

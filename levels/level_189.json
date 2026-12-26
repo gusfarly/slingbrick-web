@@ -1,0 +1,21 @@
+{
+  "id": 189,
+  "kind": "clear",
+  "difficulty": "easy",
+  "field": "rect",
+  "grid": [
+    "G.G.G.G",
+    "TETENEN",
+    "TNTNTNT"
+  ],
+  "introduceBrick": "",
+  "introduceDrop": "",
+  "introduceItem": "",
+  "drops": ["WideZone", "Piercing", "Sticky"],
+  "dropChance": 0.12,
+  "timeLimit": 78,
+  "holdTime": 1.4,
+  "starTimes": [50, 66],
+  "maxLaunches": 0,
+  "coins": 24
+}

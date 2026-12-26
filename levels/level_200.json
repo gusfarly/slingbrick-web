@@ -1,0 +1,32 @@
+{
+  "id": 200,
+  "kind": "objective",
+  "difficulty": "veryHard",
+  "field": "rect",
+  "grid": [
+    "......."
+  ],
+  "introduceBrick": "",
+  "introduceDrop": "",
+  "introduceItem": "",
+  "drops": ["WideZone", "Piercing", "Sticky"],
+  "dropChance": 0.12,
+  "timeLimit": 139,
+  "holdTime": 1.2,
+  "starTimes": [102, 119],
+  "maxLaunches": 0,
+  "coins": 24,
+  "objective": {
+    "type": "breakAny",
+    "brick": "",
+    "count": 110
+  },
+  "spawner": {
+    "interval": 3.5,
+    "weightNormal": 1,
+    "weightTough": 0.8,
+    "weightExplosive": 0.5,
+    "weightSteel": 0.4,
+    "goldenChance": 0.08
+  }
+}

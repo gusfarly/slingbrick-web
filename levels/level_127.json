@@ -1,0 +1,25 @@
+{
+  "id": 127,
+  "kind": "clear",
+  "difficulty": "hard",
+  "field": "rect",
+  "grid": [
+    "...G...",
+    "..GTG..",
+    ".GTTNG.",
+    "GNTETNG",
+    ".GNTNG.",
+    "..GNG..",
+    "...G..."
+  ],
+  "introduceBrick": "",
+  "introduceDrop": "",
+  "introduceItem": "",
+  "drops": ["WideZone", "Piercing", "Sticky"],
+  "dropChance": 0.12,
+  "timeLimit": 82,
+  "holdTime": 1.2,
+  "starTimes": [51, 71],
+  "maxLaunches": 39,
+  "coins": 24
+}
