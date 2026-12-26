@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "levels": [
+    {"id": 101, "sha256": "136fb1b26d04d0fde734972de1124fa9064c86e17be7bff163a1e60c4b3b6e2c", "minGame": 1},
+    {"id": 102, "sha256": "74f2c672adcd58dc26c1ab7477c176e61911c3b2e70c29be0e8338a84004181d", "minGame": 1},
+    {"id": 103, "sha256": "235f818acc9c19119879fa445fe67855b4a62cb42a04b4755c608b3c195ea5bd", "minGame": 1},
+    {"id": 104, "sha256": "106067a46964ecbf9cda1bcb8b207687805de0876d108dc44a6b46245ff3284b", "minGame": 1},
+    {"id": 105, "sha256": "0ee653c3039a7988fb4ff9e71d9cf50d7966374aeef8b1cbef05e911e7410f94", "minGame": 1}
+  ]
+}

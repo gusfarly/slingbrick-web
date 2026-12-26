@@ -1,0 +1,3 @@
+# Level files are served byte for byte and their sha256 is in levels/index.json: git must never
+# convert their line endings (core.autocrlf would check them out as CRLF and break the hashes).
+levels/*.json -text
