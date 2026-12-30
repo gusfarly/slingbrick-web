@@ -7,7 +7,7 @@
     "...S...",
     "..TET..",
     ".TTTTT.",
-    "TTETSTT",
+    "TTET.TT",
     "ETTETTE",
     "TETTETT",
     ".T.T.T."
@@ -17,9 +17,9 @@
   "introduceItem": "",
   "drops": ["WideZone", "Piercing", "Sticky"],
   "dropChance": 0.12,
-  "timeLimit": 170,
-  "holdTime": 1.2,
-  "starTimes": [65, 108],
-  "maxLaunches": 105,
+  "timeLimit": 97,
+  "holdTime": 1.9,
+  "starTimes": [55, 74],
+  "maxLaunches": 48,
   "coins": 24
 }

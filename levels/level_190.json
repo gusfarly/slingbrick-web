@@ -5,7 +5,7 @@
   "field": "rect",
   "grid": [
     "NNENENN",
-    "..S.S..",
+    ".......",
     "NTNTNTN",
     "NNNNNNN"
   ],
@@ -14,9 +14,9 @@
   "introduceItem": "",
   "drops": ["WideZone", "Piercing", "Sticky"],
   "dropChance": 0.12,
-  "timeLimit": 180,
-  "holdTime": 1.2,
-  "starTimes": [113, 144],
-  "maxLaunches": 113,
+  "timeLimit": 67,
+  "holdTime": 1.8,
+  "starTimes": [57, 62],
+  "maxLaunches": 27,
   "coins": 24
 }

@@ -4,10 +4,10 @@
   "difficulty": "easy",
   "field": "rect",
   "grid": [
-    ".TT.NN.",
+    ".NN.NN.",
     "NNNNNNN",
-    "NTNNNTN",
-    ".NNNNT.",
+    "NNNNNNN",
+    ".NNNNN.",
     "..NNN..",
     "...N..."
   ],
@@ -16,9 +16,9 @@
   "introduceItem": "",
   "drops": ["WideZone", "Piercing", "Sticky"],
   "dropChance": 0.12,
-  "timeLimit": 101,
-  "holdTime": 1.4,
-  "starTimes": [80, 88],
-  "maxLaunches": 46,
+  "timeLimit": 115,
+  "holdTime": 2.1,
+  "starTimes": [81, 92],
+  "maxLaunches": 43,
   "coins": 24
 }

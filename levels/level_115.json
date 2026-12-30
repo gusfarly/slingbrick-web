@@ -11,15 +11,15 @@
   "introduceItem": "",
   "drops": ["WideZone", "Piercing", "Sticky"],
   "dropChance": 0.12,
-  "timeLimit": 131,
-  "holdTime": 1.2,
-  "starTimes": [90, 107],
+  "timeLimit": 115,
+  "holdTime": 2.0,
+  "starTimes": [76, 92],
   "maxLaunches": 0,
   "coins": 24,
   "objective": {
     "type": "breakType",
     "brick": "Normal",
-    "count": 30
+    "count": 24
   },
   "spawner": {
     "interval": 5,

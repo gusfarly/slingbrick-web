@@ -4,21 +4,20 @@
   "difficulty": "easy",
   "field": "rect",
   "grid": [
-    "TNNNNTN",
-    ".NTNNT.",
+    "NNNNNNN",
+    ".NNNNN.",
     "..NEN..",
-    "..TNN..",
-    ".TNNTT.",
-    "NNTNNTN"
+    "..NNN..",
+    ".NNNNN."
   ],
   "introduceBrick": "",
   "introduceDrop": "",
   "introduceItem": "",
   "drops": ["WideZone", "Piercing", "Sticky"],
   "dropChance": 0.12,
-  "timeLimit": 112,
-  "holdTime": 1.4,
-  "starTimes": [83, 96],
-  "maxLaunches": 52,
+  "timeLimit": 97,
+  "holdTime": 2.1,
+  "starTimes": [66, 80],
+  "maxLaunches": 38,
   "coins": 24
 }

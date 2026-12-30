@@ -5,20 +5,19 @@
   "field": "rect",
   "grid": [
     "...N...",
-    "..TTN..",
-    "TTTENNN",
-    ".NNNTN.",
-    ".NT.NT.",
-    "N.....N"
+    "..NNN..",
+    "NNNENNN",
+    ".NNNNN.",
+    ".NN.NN."
   ],
   "introduceBrick": "",
   "introduceDrop": "",
   "introduceItem": "",
   "drops": ["WideZone", "Piercing", "Sticky"],
   "dropChance": 0.12,
-  "timeLimit": 91,
-  "holdTime": 1.4,
-  "starTimes": [62, 76],
-  "maxLaunches": 40,
+  "timeLimit": 75,
+  "holdTime": 2.0,
+  "starTimes": [50, 64],
+  "maxLaunches": 30,
   "coins": 24
 }

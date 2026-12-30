@@ -16,9 +16,9 @@
   "introduceItem": "",
   "drops": ["WideZone", "Piercing", "Sticky"],
   "dropChance": 0.12,
-  "timeLimit": 86,
-  "holdTime": 1.4,
-  "starTimes": [66, 75],
-  "maxLaunches": 40,
+  "timeLimit": 121,
+  "holdTime": 2.1,
+  "starTimes": [79, 92],
+  "maxLaunches": 49,
   "coins": 24
 }
