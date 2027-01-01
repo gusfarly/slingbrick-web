@@ -3,3 +3,6 @@
 levels/*.json -text
 # The game reads config/tuning.json (grab settings); keep it byte for byte too.
 config/*.json -text
+# Signatures (<file>.sig, WebSignature in the game): one base64 line each; keep them byte for byte too.
+config/*.sig -text
+levels/*.sig -text
